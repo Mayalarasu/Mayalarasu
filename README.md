@@ -11,12 +11,6 @@
       src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eXo2aXQxaXpzaDRqNDBkcTR5dmxqNnp2aXVlZW9tMHl2enFxbWZ6ZiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/eRTV1ajRifLUGFh084/giphy.gif"
       style="width:200px; max-width:100%; height:auto; display:block; margin:0 auto 15px;"
       alt="developer animation"/>
-    <!-- PROFILE VIEWS (CENTERED) -->
-    <p align="center">
-      <img
-        src="https://komarev.com/ghpvc/?username=Mayalarasu&label=Profile%20Views&color=a855f7&labelColor=4D3A91&style=flat-square"
-        alt="profile views"/>
-    </p>
   </div>
 </div>
 
@@ -105,41 +99,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
     <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
     <img alt="Skills Animation" src="./Skills_Animation_White.gif">
-  </picture>
-</p>
-
-<!-- ========================= 📊 STATS & STREAKS ========================= -->
-<h2 align="center">Stats &amp; Activity</h2>
-<!-- streak-->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=Mayalarasu&theme=tokyonight&hide_border=true&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&sideNums=a855f7&currStreakNum=a855f7">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com?user=Mayalarasu&theme=default&hide_border=true&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&sideNums=a855f7&currStreakNum=a855f7">
-    <img src="https://streak-stats.demolab.com?user=Mayalarasu&theme=default&hide_border=true&ring=a855f7&fire=c084fc&currStreakLabel=a855f7&sideNums=a855f7&currStreakNum=a855f7" alt="GitHub Streak"/>
-  </picture>
-</p>
-
-<!-- profile details-->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayalarasu&theme=tokyonight&hide_border=true&title_color=a855f7&text_color=a855f7&icon_color=c084fc">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayalarasu&theme=default&hide_border=true&title_color=a855f7&text_color=a855f7&icon_color=c084fc">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mayalarasu&theme=default&hide_border=true&title_color=a855f7&text_color=a855f7&icon_color=c084fc" alt="GitHub Profile Details"/>
-  </picture>
-</p>
-
-<!-- top languages-->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mayalarasu&theme=tokyonight&hide_border=true&title_color=a855f7&text_color=a855f7&icon_color=c084fc">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mayalarasu&theme=default&hide_border=true&title_color=a855f7&text_color=a855f7&icon_color=c084fc">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mayalarasu&theme=default&hide_border=true&title_color=a855f7&text_color=a855f7&icon_color=c084fc" alt="Repos per Language"/>
   </picture>
 </p>
 
