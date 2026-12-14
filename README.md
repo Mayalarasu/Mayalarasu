@@ -131,5 +131,5 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f3e8ff,20:e9d5ff,40:d8b4fe,60:c084fc,80:a855f7,100:7e22ce&height=120&section=footer&text=made%20with%20%E2%9C%A8%20by%20MAYALARASU%20S&fontSize=18&fontColor=2b0733&fontAlignY=75&animation=fadeIn" width="100%" alt="Mayalarasu S footer banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f3e8ff,20:e9d5ff,40:d8b4fe,60:c084fc,80:a855f7,100:7e22ce&height=120&section=footer&text=Made%20by%20MAYALARASU%20S&fontSize=18&fontColor=2b0733&fontAlignY=75&animation=fadeIn" width="100%" alt="Mayalarasu S footer banner"/>
 </p>
