@@ -1,4 +1,4 @@
-<img src="./profile-banner.jpg" width="100%" alt="Mayalarasu S banner"/>
+<img src="./profile-banner.png" width="100%" alt="Mayalarasu S banner"/>
 
 <h1 align="center">Hi <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="35" alt="wave"/>, I'm Mayalarasu!</h1>
 <h4 align="center">Forward-Deployed Engineer (FDE Network) at SkySync | B.Tech AI &amp; ML</h4>
@@ -11,6 +11,12 @@
       src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eXo2aXQxaXpzaDRqNDBkcTR5dmxqNnp2aXVlZW9tMHl2enFxbWZ6ZiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/eRTV1ajRifLUGFh084/giphy.gif"
       style="width:200px; max-width:100%; height:auto; display:block; margin:0 auto 15px;"
       alt="developer animation"/>
+    <!-- PROFILE VIEWS (CENTERED) -->
+    <p align="center">
+      <img
+        src="https://komarev.com/ghpvc/?username=Mayalarasu&label=Profile%20Views&color=a855f7&labelColor=4D3A91&style=flat-square"
+        alt="profile views"/>
+    </p>
   </div>
 </div>
 
